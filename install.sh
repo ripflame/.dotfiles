@@ -15,7 +15,6 @@ PACKAGES=(
   "omz-custom :"
   "aerospace  : cask:nikitabobko/tap/aerospace"
   "lsd        : lsd"
-  "thefuck    : thefuck"
 )
 
 STOWED=()

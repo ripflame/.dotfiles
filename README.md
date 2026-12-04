@@ -38,7 +38,6 @@ Override the nvm version with `NVM_VERSION=v0.40.2 ./install.sh` (default is `v0
 | `omz-custom` | (needs oh-my-zsh)                                                          | `~/.oh-my-zsh/custom/themes/ripflame.zsh-theme` |
 | `aerospace`  | `nikitabobko/tap/aerospace` (cask)                                         | `~/.aerospace.toml` |
 | `lsd`        | `lsd`                                                                      | `~/.config/lsd/` |
-| `thefuck`    | `thefuck`                                                                  | `~/.config/thefuck/` |
 
 `stylua`, `prettier`, and `black` are deliberately not installed via brew — Mason auto-installs them on first nvim launch (see `nvim/.config/nvim/lua/plugins/mason.lua`).
 
