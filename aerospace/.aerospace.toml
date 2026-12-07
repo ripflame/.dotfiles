@@ -131,6 +131,10 @@ run = 'layout floating'
 if.app-id = 'com.granola.app'
 run = 'layout floating'
 
+[[on-window-detected]]
+if.app-id = 'notion.id'
+run = 'layout floating'
+
 # 'main' binding mode declaration
 [mode.main.binding]
     # Terminal shortcut - focuses existing Terminal or opens new one
